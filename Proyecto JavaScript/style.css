@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f4f4f4;
+}
+
+#canvas {
+  border: 1px solid #333;
+  margin-bottom: 20px;
+  background-color: #fff;
+}
+
+#wordDisplay {
+  font-size: 2em;
+  letter-spacing: 10px;
+  margin-bottom: 20px;
+}
+
+#keyboard button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+#keyboard button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
